@@ -340,7 +340,13 @@ body.bg-light::before {
 }
 
 .table tbody td {
+    color: #d3e6e9;
     font-variant-numeric: tabular-nums;
+}
+
+.table tbody td:first-child {
+    color: #81f4e3;
+    font-weight: 570;
 }
 
 .table tbody td .btn + .btn {
