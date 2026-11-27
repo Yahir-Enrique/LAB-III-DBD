@@ -1,9 +1,9 @@
 services:
   aplicacion:
     build: .
-    container_name: project
+    container_name: app_yahir_8042
     ports:
-      - "3000:3000"
+      - "8042:3000"
     env_file:
       - .env
     volumes:
